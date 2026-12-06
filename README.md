@@ -48,8 +48,22 @@ prompt and shown in the digest.
 ```bash
 python3 -m citation_monitor init mybrand.yaml   # starter config (edit it)
 python3 -m citation_monitor report --config brand.yaml   # re-render digest from history
-python3 -m unittest discover -s tests           # 38 tests
+python3 -m unittest discover -s tests           # 41 tests
 ```
+
+### One-time paid audits (every answer included)
+
+The weekly digest quotes only competitor snippets. A paid one-time audit must include
+every answer. After the run, append the full-answer appendix:
+
+```bash
+python3 scripts/build_audit_report.py --db data/brand.db \
+  --html output/digest-2026-W49.html --out output/audit-report.html
+```
+
+The appendix lists each prompt with every engine's verbatim answer, competitor
+mentions, and any failed calls, placed before the methodology footer. The HTML is
+the deliverable; PDF prints keep the appendix collapsed.
 
 ## Architecture
 
