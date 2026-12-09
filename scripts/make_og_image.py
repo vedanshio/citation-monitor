@@ -35,7 +35,7 @@ def main():
     d.rectangle([0, 0, W, 6], fill=ACCENT)
 
     d.text((LEFT, 56), "Citation Monitor", font=font("DejaVuSans-Bold.ttf", 34), fill=INK)
-    d.text((LEFT, 106), "Xion's Micro Tools · weekly AI citation digest",
+    d.text((LEFT, 106), "CiteSignal · weekly AI citation digest",
            font=font("DejaVuSans.ttf", 23), fill=MUTED)
 
     # headline — three lines, measured to fit within W - 2*LEFT

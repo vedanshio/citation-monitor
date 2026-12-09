@@ -1,6 +1,6 @@
 # citation-monitor — Weekly AI Visibility Digest
 
-**Live product page:** https://itsxwang.github.io/citation-monitor/ · **Sample digest (real engine data):** https://itsxwang.github.io/citation-monitor/digest-2026-W46.html · **Order:** https://itsxwang.github.io/cash-register/checkout.html?item=citation-monitor-weekly-digest
+**Live product page:** https://vedanshio.github.io/citation-monitor/ · **Sample digest (real engine data):** https://vedanshio.github.io/citation-monitor/digest-2026-W46.html · **Order:** https://vedanshio.github.io/cash-register/checkout.html?item=citation-monitor-weekly-digest
 
 **Does ChatGPT, Perplexity or Gemini name your product when buyers ask?** Most founders
 have no idea. Big monitoring tools charge $29–$399/mo and are built for marketing teams.

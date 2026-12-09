@@ -137,8 +137,8 @@ def main() -> None:
 <meta property="og:type" content="article">
 <meta property="og:title" content="AI Visibility Index — AI SEO Agencies (November 2026)">
 <meta property="og:description" content="96 answers, 3 buyer questions, 2 engines. The engines named real agencies — and invented dozens that don't seem to exist.">
-<meta property="og:url" content="https://itsxwang.github.io/citation-monitor/ai-visibility-index-2026-11.html">
-<meta property="og:image" content="https://itsxwang.github.io/citation-monitor/og-image.png">
+<meta property="og:url" content="https://vedanshio.github.io/citation-monitor/ai-visibility-index-2026-11.html">
+<meta property="og:image" content="https://vedanshio.github.io/citation-monitor/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root {{ --ink:#1c2130; --muted:#6b7280; --line:#e5e7eb; --bg:#f7f7fb; --card:#ffffff;
@@ -206,8 +206,8 @@ details {{ margin:12px 0; }} summary {{ cursor:pointer; font-weight:600; font-si
   <div class="top">
     <a href="./">📈 Citation Monitor</a><span class="sp"></span>
     <a href="./">Home</a><a href="digest-2026-W47.html">Sample digest</a>
-    <a href="https://itsxwang.github.io/cash-register/tools/citation-audit-once/">Audit</a>
-    <a href="https://itsxwang.github.io/cash-register/tools/citation-monitor-weekly-digest/">Monitor</a>
+    <a href="https://vedanshio.github.io/cash-register/tools/citation-audit-once/">Audit</a>
+    <a href="https://vedanshio.github.io/cash-register/tools/citation-monitor-weekly-digest/">Monitor</a>
   </div>
 
   <header>
@@ -314,8 +314,8 @@ details {{ margin:12px 0; }} summary {{ cursor:pointer; font-weight:600; font-si
     <h2>See what AI says about your brand</h2>
     <p>The 36-question audit: exact answers, competitor gap table, and the three pages to
     publish first. One-time $49, or track it every week for $19/month.</p>
-    <a href="https://itsxwang.github.io/cash-register/tools/citation-audit-once/">Get the $49 audit →</a>
-    <a href="https://itsxwang.github.io/cash-register/tools/citation-monitor-weekly-digest/">Weekly monitor →</a>
+    <a href="https://vedanshio.github.io/cash-register/tools/citation-audit-once/">Get the $49 audit →</a>
+    <a href="https://vedanshio.github.io/cash-register/tools/citation-monitor-weekly-digest/">Weekly monitor →</a>
   </div>
 
   <h2>Method &amp; limitations</h2>
@@ -341,8 +341,8 @@ details {{ margin:12px 0; }} summary {{ cursor:pointer; font-weight:600; font-si
   </details>
 
   <footer>
-    Published 2026-11-28 by <a href="./">Citation Monitor</a> · Xion's Micro Tools ·
-    <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a><br>
+    Published 2026-11-28 by <a href="./">Citation Monitor</a> · CiteSignal ·
+    <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a><br>
     Pay in BTC / ETH / SOL. No accounts, no card processors.
   </footer>
 </div>

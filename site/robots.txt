@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /cron.log
 
-Sitemap: https://itsxwang.github.io/citation-monitor/sitemap.xml
+Sitemap: https://vedanshio.github.io/citation-monitor/sitemap.xml
