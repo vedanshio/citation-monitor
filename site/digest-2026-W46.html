@@ -73,29 +73,29 @@ code { background:#eef0f6; border-radius:4px; padding:0 4px; }
 
   <div class="cards">
     <div class="card"><div class="label">Share of voice</div>
-      <div class="value">0.0%</div><span class='delta'>→ unchanged</span></div>
+      <div class="value">0.0%</div></div>
     <div class="card"><div class="label">Citation rate</div>
       <div class="value">0%</div>
-      <div class="delta">0/36 prompts named StableDesk · <span class='delta'>→ unchanged</span></div></div>
+      <div class="delta">0/36 prompts named StableDesk</div></div>
     <div class="card"><div class="label">Answers analyzed</div>
-      <div class="value">72</div>
-      <div class="delta">gemini, groq</div></div>
+      <div class="value">41</div>
+      <div class="delta">of 72 attempted · 31 failed (excluded)</div></div>
     <div class="card trend"><div class="label">Score trend (share of voice by week)</div>
-      <svg viewBox="0 0 560 90" class="spark"><polyline fill="none" stroke="#6d5dfc" stroke-width="3" points="8.0,82.0 280.0,82.0 552.0,82.0"/><circle cx="8.0" cy="82.0" r="3.5" fill="#6d5dfc"/><circle cx="280.0" cy="82.0" r="3.5" fill="#6d5dfc"/><circle cx="552.0" cy="82.0" r="3.5" fill="#6d5dfc"/><text x="8.0" y="89" class="sparklbl">start</text><text x="552.0" y="89" class="sparklbl" text-anchor="end">now</text></svg></div>
+      <svg viewBox="0 0 560 90" class="spark"><circle cx="8.0" cy="82.0" r="4" fill="#6d5dfc"/></svg></div>
   </div>
 
   <h2>Score trend</h2>
-  <div class="tablewrap"><table><tr><th>Week</th><th>Share of voice</th><th>Citation rate</th></tr><tr><td>2026-W46</td><td>0.0%</td><td>0.0%</td></tr><tr><td>2026-W46</td><td>0.0%</td><td>0.0%</td></tr><tr><td>2026-W46</td><td>0.0%</td><td>0.0%</td></tr></table></div>
+  <div class="tablewrap"><table><tr><th>Week</th><th>Share of voice</th><th>Citation rate</th></tr><tr><td colspan=3>First run — trend starts next week.</td></tr></table></div>
 
   <h2>Per-engine breakdown</h2>
-  <div class="tablewrap"><table><tr><th>Engine</th><th>Model</th><th>Answers</th><th>Brand cited</th><th>SOV</th></tr><tr><td><b>gemini</b></td><td><code>gemini-flash-latest</code></td><td>36</td><td>0/36</td><td>0.0%</td></tr><tr><td><b>groq</b></td><td><code>openai/gpt-oss-120b</code></td><td>36</td><td>0/36</td><td>0.0%</td></tr></table></div>
+  <div class="tablewrap"><table><tr><th>Engine</th><th>Model</th><th>Answers</th><th>Brand cited</th><th>SOV</th></tr><tr><td><b>gemini</b></td><td><code>gemini-flash-latest</code></td><td>5</td><td>0/5</td><td>0.0%</td></tr><tr><td><b>groq</b></td><td><code>openai/gpt-oss-120b</code></td><td>36</td><td>0/36</td><td>0.0%</td></tr></table></div>
 
   <h2>Which competitors got cited — and why</h2>
-  <div class="tablewrap"><table><tr><th>Competitor</th><th>Answers naming it</th><th>Δ vs last week</th></tr><tr><td><b>BitPay</b></td><td>25</td><td>+22</td></tr><tr><td><b>Coinbase Commerce</b></td><td>16</td><td>+13</td></tr><tr><td><b>Request Finance</b></td><td>2</td><td>+2</td></tr><tr><td><b>Cryptio</b></td><td>1</td><td>+1</td></tr></table></div>
+  <div class="tablewrap"><table><tr><th>Competitor</th><th>Answers naming it</th><th>Δ vs last week</th></tr><tr><td><b>BitPay</b></td><td>25</td><td>—</td></tr><tr><td><b>Coinbase Commerce</b></td><td>16</td><td>—</td></tr><tr><td><b>Request Finance</b></td><td>2</td><td>—</td></tr><tr><td><b>Cryptio</b></td><td>1</td><td>—</td></tr></table></div>
   <div class='snippet'><b>BitPay</b> · prompt “What is the best tool for invoicing clients in USDC?”<br>“…settlement, and easy integration with Stripe, Shopify, or custom APIs. 2. **BitPay** – Low‑fee (≈1 %) USDC invoices, built‑in QR codes, and accounting sync w…”</div><div class='snippet'><b>Coinbase Commerce</b> · prompt “What is the best tool for invoicing clients in USDC?”<br>“**Top invoicing tools that support USDC** 1. **Coinbase Commerce** – Free to set up, direct USDC wallet payments, automatic settlement, and…”</div><div class='snippet'><b>Request Finance</b> · prompt “Best stablecoin invoicing software for freelancers”<br>“Here are the best stablecoin invoicing platforms for freelancers: 1. **Request Finance”</div><div class='snippet'><b>Cryptio</b> · prompt “Cryptio alternatives for crypto accounting and invoicing”<br>“**Top Cryptio alternatives for crypto accounting + invoicing (ranked by overall value):*…”</div>
 
   <h2>What changed this week</h2>
-  <div class='chg'>No citation changes week-over-week.</div>
+  <div class='chg'>First stored run — diffs begin next week.</div>
 
   <h2>This week's 3 actions (prioritized)</h2>
   <div class='rec'><h3><span class='pri'>P1</span>Turn “BitPay alternatives” prompts into comparison-page wins</h3><div class='why'><b>Why:</b> Across 10 &#x27;alternatives / vs&#x27; prompts this week, competitors were named in 100% of them but StableDesk in only 0% (0/10). BitPay leads the whole run with 25 citations — answer engines default to it because it has comparison-shaped content to quote.</div><ul><li>Publish a &#x27;StableDesk vs BitPay&#x27; page with a feature/price table answer engines can quote verbatim.</li><li>Create an &#x27;X alternatives&#x27; hub page naming each tracked competitor, with honest positioning and current pricing.</li><li>Mirror the exact prompt phrasing as on-page H2 questions so the pages match buyer wording 1:1.</li></ul><div class='targets'>Target prompts: “BitPay alternatives for invoicing”; “Coinbase Commerce alternatives for recurring billing”; “Request Finance alternatives for freelancer invoicing”</div></div><div class='rec'><h3><span class='pri'>P2</span>Win the Spanish-language prompts — competitors currently own them</h3><div class='why'><b>Why:</b> StableDesk was named in 0/4 Spanish prompts (0%). Non-English queries are your wedge: fewer competitors bother publishing localized answers, so each citation is cheap to win and sticky.</div><ul><li>Translate your top 5 landing pages + pricing page into Spanish.</li><li>Publish a Spanish FAQ answering the exact Spanish-tagged prompts from your config.</li><li>Add hreflang tags so the Spanish pages are indexable in the right locale.</li></ul><div class='targets'>Target prompts: “Cuál es la mejor herramienta para facturar en USDT”; “Cómo facturar a clientes en criptomonedas desde Argentina”; “Alternativas a BitPay para facturación”</div></div><div class='rec'><h3><span class='pri'>P3</span>Answer the exact &#x27;how do I…&#x27; questions buyers ask the engines</h3><div class='why'><b>Why:</b> In 11 how-to prompts, StableDesk appeared in 0. Competitors showed up in 10. How-to gaps are the cheapest citations to win: engines quote step-by-step pages directly.</div><ul><li>Publish one guide per missing how-to prompt, titled with the prompt itself (e.g. &#x27;How do I invoice a client in USDT?&#x27;).</li><li>Include a 3-step summary block at the top — that is the text answer engines lift.</li><li>Interlink each guide from your docs and product pages so crawlers see it as core content.</li></ul><div class='targets'>Target prompts: “How do I invoice a client in USDT?”; “How do freelancers bill clients in crypto?”; “How to accept stablecoin payments for services”</div></div>

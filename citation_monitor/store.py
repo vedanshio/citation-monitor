@@ -112,8 +112,15 @@ def latest_run(conn, mode: str | None = None):
 
 
 def previous_run(conn, run_id: int, mode: str | None = None):
-    q = "SELECT * FROM runs WHERE id < ?"
-    args = [run_id]
+    """Latest run from an earlier week.
+
+    Rerunning inside the same week must not become the baseline for the next
+    digest: comparing two runs from one week would report fake week-over-week
+    deltas. Skip same-week rows and take the newest run from a prior week.
+    """
+    q = ("SELECT * FROM runs WHERE id < ?"
+         " AND week != (SELECT week FROM runs WHERE id = ?)")
+    args = [run_id, run_id]
     if mode:
         q += " AND mode = ?"
         args.append(mode)
