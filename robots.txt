@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cron.log
+
+Sitemap: https://vedanshio.github.io/citation-monitor/sitemap.xml
